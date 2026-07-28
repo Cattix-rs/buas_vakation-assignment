@@ -20,7 +20,7 @@ namespace Tmpl8
     {
     }
 
-    Sprite theSprite(new Surface("assets/ruben_for_buas_project.png"),1);
+    Sprite the_Sprite(new Surface("assets/ruben_for_buas_project.png"),1);
     // -----------------------------------------------------------
     // Main application tick function
     // -----------------------------------------------------------
@@ -34,7 +34,7 @@ namespace Tmpl8
         screen->Print("hello world", 2, 2, 0xffffff);
         
        
-        theSprite.Draw(screen, 100, 100);
+        the_Sprite.Draw(screen, 100, 100);
        
     }
 };
